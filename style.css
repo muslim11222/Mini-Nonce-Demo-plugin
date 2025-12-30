@@ -1,0 +1,21 @@
+.mini-nonce {
+    background: #ffffff;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 6px;
+}
+
+.mini-nonce input[type="email"] {
+    width: 100%;
+    max-width: 350px;
+}
+
+.success {
+    color: #0a7d00;
+    font-weight: bold;
+}
+
+.error {
+    color: #c00000;
+    font-weight: bold;
+}
